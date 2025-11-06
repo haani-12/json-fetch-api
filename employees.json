@@ -1,0 +1,52 @@
+[
+  {
+    "id": 1,
+    "name": "Ali Khan",
+    "designation": "Frontend Developer"
+  },
+  {
+    "id": 2,
+    "name": "Sara Ahmed",
+    "designation": "UI/UX Designer"
+  },
+  {
+    "id": 3,
+    "name": "Hassan Raza",
+    "designation": "Backend Developer"
+  },
+  {
+    "id": 4,
+    "name": "Ayesha Noor",
+    "designation": "Full Stack Developer"
+  },
+  {
+    "id": 5,
+    "name": "Bilal Aslam",
+    "designation": "Project Manager"
+  },
+  {
+    "id": 6,
+    "name": "Fatima Zafar",
+    "designation": "QA Engineer"
+  },
+  {
+    "id": 7,
+    "name": "Omar Iqbal",
+    "designation": "DevOps Engineer"
+  },
+  {
+    "id": 8,
+    "name": "Hina Khalid",
+    "designation": "Database Administrator"
+  },
+  {
+    "id": 9,
+    "name": "Zain Malik",
+    "designation": "React Developer"
+  },
+  {
+    "id": 10,
+    "name": "Nida Javed",
+    "designation": "Software Engineer"
+  }
+]
